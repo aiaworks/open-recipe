@@ -1,0 +1,12 @@
+# Changelog
+
+## 0.1 (draft)
+
+Initial clean baseline. Consolidates the privately developed methodology into a fresh repository and version sequence.
+
+- Two portable skills: `create-recipe` and `follow-recipe`. Three guiding questions: Intent, Knowledge and Verification. Four principles: preserve knowledge, enable independent creation, verify intent and continuously improve.
+- Support recipes for whole projects and individual capabilities, including transfer into existing products. Preserve intent and transferable discoveries, adapt to the destination, and verify meaningful outcomes and affected regressions.
+- Emphasize knowledge compression, avoiding unnecessary rediscovery, and capturing discoveries during ordinary work. Treat resource savings as a research hypothesis, not a guaranteed result.
+- Keep verification intrinsic to creation, following and evolution. Retain repeatable verification, repair and regression checks, and honest reporting of incomplete evidence.
+- Keep the repository free of example collections, reference packages, implementation code and confidential material. Historical research summaries refer to earlier private drafts, not the reset version sequence; they do not establish validation of this baseline.
+- CC BY 4.0 for first-party documentation and skills; separate rights apply to other material.

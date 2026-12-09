@@ -1,0 +1,28 @@
+# Open Recipe
+
+> Preserve earned knowledge, avoid unnecessary rediscovery, realize intent independently, verify and improve.
+
+Use an authorized checkout at one consistent revision, or the links below. No installation is required.
+
+- Create or update a project or feature recipe from authorized sources: create-recipe.
+- Build a project, integrate a feature into an existing product, or evolve a capability: follow-recipe.
+- Verify an existing result: follow-recipe, read-only unless changes are authorized.
+- Explain Open Recipe: read the overview and specification without editing.
+
+Read the [specification](https://github.com/aiaworks/open-recipe/blob/main/SPECIFICATION.md) and the relevant skill. If intent is unclear, ask about the desired task and authorized source materials. Do not bypass access restrictions or publish, disclose, install or deploy without authorization.
+
+## Skills
+
+- [create-recipe](https://github.com/aiaworks/open-recipe/blob/main/skills/create-recipe/SKILL.md): Capture intent, knowledge and meaningful verification.
+- [follow-recipe](https://github.com/aiaworks/open-recipe/blob/main/skills/follow-recipe/SKILL.md): Create, verify, fix and learn.
+
+## Documentation
+
+- [Overview](https://github.com/aiaworks/open-recipe/blob/main/README.md)
+- [Starter recipe](https://github.com/aiaworks/open-recipe/blob/main/recipe/STARTER.md)
+- [Research](https://github.com/aiaworks/open-recipe/blob/main/research/README.md) (optional; not routine workflow instructions)
+- [License](https://github.com/aiaworks/open-recipe/blob/main/LICENSE)
+
+For authorized persistent installation, optional [Skills CLI](https://github.com/vercel-labs/skills): `npx skills add aiaworks/open-recipe --skill create-recipe --skill follow-recipe`. Private repository access is required until public release. Installation has not been tested end to end.
+
+Open Recipe by AIA and contributors. First-party documentation and skills are CC BY 4.0.

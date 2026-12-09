@@ -1,6 +1,4 @@
-# <img src="assets/mark.png" width="38" height="38" alt=""> Open Recipe
-
-## Follow the recipe.
+# ![Open Recipe: Share the insight, not the code](assets/banner.webp)
 
 Paste into your coding agent:
 

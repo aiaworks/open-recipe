@@ -1,6 +1,6 @@
 # Open Recipe website
 
-Recipe version: 0.1-draft (standard 0.1)
+Recipe version: 0.1.1-draft (standard 0.1)
 Maintainers: AIA (aiaworks)
 Provenance: [canonical README](../README.md), [specification](../SPECIFICATION.md), owner-approved design decisions and [historical pilot](../PILOT.md).
 License: [CC BY 4.0](../LICENSE) for first-party recipe prose; respect asset rights.
@@ -13,7 +13,7 @@ Use plain typography, compact branding, simple separators and readable layouts. 
 
 ## Knowledge
 
-- Earlier decorative paper cards, tilt, stickers and a secondary tagline were rejected by the owner; avoid those, gradient decoration, badge walls, large banners and excessive shadows. Use the compact canonical brand mark. These are design decisions, not measured usability findings.
+- Earlier decorative paper cards, tilt, stickers and a secondary tagline were rejected by the owner; avoid those, gradient decoration, badge walls, large banners and excessive shadows. Inspect the [README banner](../assets/banner.webp) when checking the headline. Use the [compact canonical brand mark](../assets/mark.png). These are design decisions, not measured usability findings.
 - Separate website and README prose drifted. Render the canonical README or a revision-pinned snapshot. Link or package matching [index](../llms.txt), [specification](../SPECIFICATION.md), [starter](STARTER.md), [license](../LICENSE), [create-recipe](../skills/create-recipe/SKILL.md), [follow-recipe](../skills/follow-recipe/SKILL.md) and [research](../research/README.md). A deployed site SHOULD expose byte-identical /llms.txt; if provided, verify its bytes. Keep the current GitHub prompt until an authorized public domain exists.
 - The pilot showed that a visible control is not proof of its effect. Verify downloaded bytes, clipboard outcomes and actual delivery; injected HTML is not evidence of deployed behavior. Offer a selectable fallback if clipboard access fails.
 
@@ -23,6 +23,7 @@ The following scenarios define required outcomes and their evidence together. Re
 
 | ID | Intent and observable proof |
 | --- | --- |
+| V00 | **MUST** verify reference use before assessing the website. Enumerate this recipe’s references at the declared revision, including both images. Match each to the builder’s pre-implementation record of full inspection, a concrete observation and the decision it informed. Flag missing, partial or late evidence even if V01–V06 pass. |
 | V01 | MUST: Render README content from the declared revision. Compare wording, section order, links, headline and exact prompt, with no secondary tagline or competing primary action. Verify the two skills, four principles, three questions, knowledge-reuse and feature-transfer positioning and research limitations match the source. No project example collection or confidential material. |
 | V02 | MUST: Exercise the prompt copy action and compare actual clipboard contents, or demonstrate the selectable-text fallback. Verify the single index routes creation from an idea, project or feature, following (including feature integration), read-only verification and information requests before claiming end-to-end routing. Optional installation stays in the index. |
 | V03 | MUST: Open linked starter, spec, license, research and skill documents. Verify actual destinations or downloadable bytes match the same revision; if deployed and provided, compare /llms.txt bytes. |

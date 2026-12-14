@@ -1,13 +1,13 @@
 # Open Recipe website
 
-Recipe version: 0.1.1-draft (standard 0.1)
+Recipe version: 0.2-draft (standard 0.2)
 Maintainers: AIA (aiaworks)
 Provenance: [canonical README](../README.md), [specification](../SPECIFICATION.md), owner-approved design decisions and [historical pilot](../PILOT.md).
 License: [CC BY 4.0](../LICENSE) for first-party recipe prose; respect asset rights.
 
 ## Intent
 
-A restrained, useful documentation website for Open Recipe. The [README](../README.md) is the authoritative public narrative, including exact headline, prompt, principles, three guiding questions, skills, knowledge reuse, feature transfer into existing products, verification, optional RSI, research, draft status and licensing. Preserve its substantive wording, links and order at one recorded revision. The headline is “Follow the recipe.” No secondary tagline, separate quick-start or marketing copy. Put one pasteable prompt directly beneath it.
+A restrained, useful documentation website for Open Recipe. The [README](../README.md) is the authoritative public narrative, including the prompt, principles, three guiding questions, skills, knowledge reuse, feature transfer into existing products, verification, optional RSI, research, draft status and licensing. Preserve its substantive wording, links and order at one recorded revision. Use the banner’s product name “Open Recipe” as the website heading. This recipe governs its presentation. Omit the banner artwork and tagline. No secondary tagline, separate quick-start or marketing copy. Put one pasteable prompt directly beneath it.
 
 Use plain typography, compact branding, simple separators and readable layouts. The design should be functional and sober, not pixel-identical to earlier previews. Framework, language and exact rendering are open choices. No original or generated website implementation belongs in this repository.
 
@@ -24,11 +24,11 @@ The following scenarios define required outcomes and their evidence together. Re
 | ID | Intent and observable proof |
 | --- | --- |
 | V00 | **MUST** verify reference use before assessing the website. Enumerate this recipe’s references at the declared revision, including both images. Match each to the builder’s pre-implementation record of full inspection, a concrete observation and the decision it informed. Flag missing, partial or late evidence even if V01–V06 pass. |
-| V01 | MUST: Render README content from the declared revision. Compare wording, section order, links, headline and exact prompt, with no secondary tagline or competing primary action. Verify the two skills, four principles, three questions, knowledge-reuse and feature-transfer positioning and research limitations match the source. No project example collection or confidential material. |
+| V01 | MUST: Render README content from the declared revision. Check that the main heading reads “Open Recipe”. Compare wording from the prompt onward, section order, links and exact prompt, with no secondary tagline or competing primary action. Verify the two skills, four principles, three questions, knowledge-reuse and feature-transfer positioning and research limitations match the source. No project example collection or confidential material. |
 | V02 | MUST: Exercise the prompt copy action and compare actual clipboard contents, or demonstrate the selectable-text fallback. Verify the single index routes creation from an idea, project or feature, following (including feature integration), read-only verification and information requests before claiming end-to-end routing. Optional installation stays in the index. |
 | V03 | MUST: Open linked starter, spec, license, research and skill documents. Verify actual destinations or downloadable bytes match the same revision; if deployed and provided, compare /llms.txt bytes. |
 | V04 | MUST: Exercise navigation and copy controls at 390 and 1440 CSS pixels. No horizontal page overflow; readable text and usable actions. SHOULD: keyboard access, semantic headings, visible focus, adequate contrast and accessible controls. |
 | V05 | MUST: Inspect desktop and mobile renders for restrained documentation styling and no prohibited decorations. SHOULD: compact brand mark and early prompt on both. |
 | V06 | MUST: Inspect distributed recipe for documentation and authorized assets only, not website implementation code. SHOULD: preview works without required external runtime requests, tracking or page errors. Verify real browser delivery and distinguish local, injected and hosted evidence. |
 
-Report actual revision, environment, evidence and gaps. Mandatory failed or unverified outcomes block completion. Change canonical content at its source; do not publish, deploy or introduce telemetry or automated improvement without authorization.
+Report V00 separately from V01–V06 and give an overall verdict. Report actual revision, environment, evidence and gaps. Mandatory failed or unverified outcomes block completion. Change canonical content at its source; do not publish, deploy or introduce telemetry or automated improvement without authorization.

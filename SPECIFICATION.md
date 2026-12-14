@@ -1,6 +1,6 @@
 # Open Recipe specification
 
-Version 0.1 (draft)
+Version 0.2 (draft)
 
 An Open Recipe transfers knowledge so agents can independently realize and verify intent, whether creating a project, integrating a feature into an existing product or improving a capability. Software is the initial research focus; recipes may describe other projects or activities. Exact reproduction is an objective only where intended.
 
@@ -39,13 +39,19 @@ Independent reconstruction uses the recipe and authorized materials, not the ori
 
 The recipe defines what to prove; the implementation provides how to prove it. Both skills MUST verify and refine their output.
 
+**Basis of the claim.** Before implementation, record scope, recipe revision, methodology revision (standard and skills used), and required process checks. For a historical review, use the rules that governed that work. A recipe’s authoring revision alone does not identify the builder’s workflow. If the basis is unknown, disclose it and withhold that completion claim. Report any comparison against newer rules separately.
+
 **Recipe ready:** Intent, essential constraints and consequential knowledge are coherent, sufficiently captured and grounded; each mandatory requirement has actionable verification criteria. Review against authorized sources or agreed intent, remove unjustified prescriptions, fix gaps and repeat. Unresolved mandatory ambiguity or missing evidence necessary to define a requirement prevents readiness. Mark the draft and blocker honestly. A ready recipe does not prove the result works.
+
+**Process evidence.** Under this revision, builders MUST inspect and log every supplied reference in full before any implementation step, even for a partial build. Include native media and expressly incorporated companions. Exclude incidental links inside sources. For each source and revision, record what was inspected, an observation and the decision it informs, or record that there are no references. A dated or ordered record must establish the sequence. Stop on any gap. A later inspection cannot establish earlier compliance.
 
 **Implementation done:** Demonstrate the defining intent and every applicable mandatory requirement in scope; fix resolvable failures and rerun relevant regressions. Every implementation MUST retain a repeatable, documented verification capability proportionate to the result (tests, tools, inspections, measurements or reproducible review procedures). Choose criteria before building and derive meaningful checks beyond supplied examples. Exercise actual journeys, outcomes, experience and side effects, including consequential state transitions, boundaries and failures. For integration, demonstrate the intended benefit within the destination's ordinary workflows and verify affected existing behavior and regressions. Distinguish validity from intended quality; verify important quality objectives rather than relying on technical passes alone. Test technical properties where they matter to intent, including security, accessibility, reliability, performance and data integrity.
 
 For consequential checks ask: would this reject a real violation and accept an equally valid alternative? Where useful, try both. Prefer discriminating scenarios over repetitive assertions; use qualitative judgment and appropriate human or expert review where necessary. Disclose simulated or bypassed boundaries and inaccessible evidence. Product validation (whether the intended result serves users) is distinct from verifying intent. Do not claim validation, exact compatibility or full conformance beyond observed scope.
 
-Build, verify, fix and repeat. A mandatory failed, partial, blocked or untested requirement blocks completion. When access, capability or budget prevents progress, report the actual partial or unverified result. Record revision, environment, scope, evidence, expected and observed outcomes, unmet recommendations and remaining gaps. Excluded is not passed. Preserve criteria; never weaken checks to make a failure pass. Independent verification may be requested read-only without unauthorized changes.
+**Verdict.** Report process and outcome evidence separately. For each required check distinguish passed, failed (observed violation) and unverified (missing, partial or blocked evidence). Only pass overall when both sets pass for the stated scope. Otherwise report completion blocked and name the affected checks. A correct result with no inspection record can pass outcome checks while process remains unverified. A documented first reading after work began fails the process check.
+
+Build, verify, fix and repeat. When access, capability or budget prevents progress, report the actual partial or unverified result. Record revision, environment, scope, evidence, expected and observed outcomes, unmet recommendations and remaining gaps. Excluded is not passed. Preserve criteria; never weaken checks to make a failure pass. Independent verification may be requested read-only without unauthorized changes.
 
 Record a defect once with its consequences and dependent unverified paths; distinguish direct failure from downstream coverage gaps. Distinguish the outcome from its cause and repair target: implementation, recipe, verification, methodology or environment. An ordinary code error is not evidence of recipe failure; a valid alternative is not a defect.
 

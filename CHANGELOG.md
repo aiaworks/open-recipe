@@ -3,7 +3,7 @@
 ## 0.2 (draft)
 
 - Make full pre-build inspection part of the standard. Pin the governing revisions and report process, outcomes and overall completion separately. Keep historical judgments tied to their original rules.
-- Check source conflicts and test whether a plausible violation could escape observation. Clarify website heading and standalone revision selection.
+- Check source conflicts and test whether a plausible violation could escape observation. Flag the website heading conflict and clarify standalone revision selection.
 
 ## 0.1 (draft)
 

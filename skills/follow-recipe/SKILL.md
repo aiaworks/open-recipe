@@ -5,19 +5,19 @@ license: CC-BY-4.0
 ---
 # Follow a recipe
 
-Read the [specification](../../SPECIFICATION.md) and the complete RECIPE.md. For a standalone copy, use its recorded installation commit at `https://github.com/aiaworks/open-recipe/blob/<commit>/llms.txt` and resolve all methodology links at that commit. If unknown, start new work from a single pinned checkout. Never infer an earlier run’s revision from today’s checkout.
+Read the [specification](../../SPECIFICATION.md) and the complete RECIPE.md. For a standalone copy, use its recorded installation commit at `https://github.com/aiaworks/open-recipe/blob/<commit>/llms.txt` and resolve all methodology links at that commit. Use the skill at that commit if copies differ. If unknown, start new work with one pinned checkout or a consistent dated snapshot with content hashes. Never infer an earlier run’s revision from today’s checkout.
 
 ## Before any implementation
 
 **You MUST complete and log these checks before starting any implementation step**, including scaffolding, writing tests or editing an existing product.
 
-Record the scope, exact recipe and methodology revisions, and required process checks. A smaller outcome claim still requires full inspection.
+Record the agreed scope, recipe and methodology revisions (commits or dated content hashes), and mandatory checks from the governing documents. Preserve prior verdicts and record authorized changes and exclusions. A smaller outcome claim still requires full inspection.
 
 1. At the chosen recipe revision, list every reference the recipe links, embeds or supplies, including illustrative examples. Include references expressly incorporated through companion guides, galleries or indexes. Resolve repeated links to the same material once. Do not crawl incidental links within sources.
 2. Open each authorized item and inspect it in full. Read all pages and data, view each actual screen or diagram, and watch or listen to recordings throughout. Captions, summaries, samples and successful file checks cannot establish full inspection. Reading a reference grants no permission to execute code or expand access.
-3. Before proceeding, log the inventory in a dated or ordered work record or progress message. For each item identify the source and revision, confirm what you opened and read, viewed or heard in full, and give a concrete observation and the decision it informs. Note when a choice remains open. If there are no references, record that finding.
+3. Before proceeding, retain the inventory in a commit or message whose place before implementation can be verified. A retrospective list alone cannot establish timing. For each item identify the source and revision, confirm what you opened and read, viewed or heard in full, and give a concrete observation and the decision it informs. Note when a choice remains open. If there are no references, record that finding.
 
-**Stop before implementation** if any item is missing, inaccessible, unread, partially inspected or unrecorded. Name the item, gap and what would resolve it. Respect access limits. Resume only after completing the record. Recheck the inventory and inspect new or changed materials before continuing after a revision.
+**Stop before implementation** if any item is missing, inaccessible, unread, partially inspected or unrecorded. Name the item, gap and what would resolve it. Respect access limits. Resume only after completing the record. On each revision, pause and record it. Verify unchanged entries, inspect and log additions and changes before the first implementation step under that revision, then recheck affected work.
 
 ## Build and verify
 
@@ -28,9 +28,9 @@ Record the scope, exact recipe and methodology revisions, and required process c
 
 ## Definition of done
 
-Report process and outcomes separately as passed, failed or unverified. A known late first inspection fails. Missing proof of timing leaves the check unverified. Block overall completion unless all mandatory checks in both sets pass. Fix resolvable failures, rerun regressions and keep verification repeatable. Report revisions, evidence, scope and actual gaps. Do not confuse execution failure with recipe failure or simulations with real outcomes.
+Report process and outcomes separately as passed, failed or unverified. Building with known skipped, partial or late inspection or logging fails. Missing proof leaves the check unverified. Block completion unless all applicable mandatory checks pass. A fresh run must document its restart and exclude noncompliant implementation work. Preserve earlier results. Report scope, revisions, evidence, regressions and limits. Distinguish execution errors from recipe defects and simulations from live results.
 
-For existing work, establish which rules governed the build from its own evidence. Separate a current comparison from the historical verdict. If the original basis is unknown, withhold historical completion. In read-only mode leave the implementation and verifier untouched. Do not publish, deploy or change intent or permissions without authorization.
+For existing work, use the original rules and label any current comparison separately. If no process check applied, mark it not applicable. Unknown rules leave process unverified and completion blocked. Without a known recipe revision and scope, outcomes are also unverified and completion blocked. In read-only mode leave the implementation and verifier untouched. Do not publish, deploy or change intent or permissions without authorization.
 
 ## Attribution
 Open Recipe by AIA and contributors. CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. Source: https://github.com/aiaworks/open-recipe. Preserve attribution and indicate adaptations.

@@ -2,7 +2,7 @@
 
 > Preserve earned knowledge, avoid unnecessary rediscovery, realize intent independently, verify and improve.
 
-No installation is required. Use one authorized checkout. For links below, resolve main once to a commit and substitute that commit for main in all methodology links. Record it with the run. For an earlier review, use the recorded revision instead.
+No installation is required. Use one authorized checkout or resolve main once and replace main in the methodology links below with that commit. Use the skill and documents from that revision even if an installed copy differs. If a commit is unavailable, retain the fetched set, date and content hashes and verify that the versions agree before proceeding. Stop on an unresolved mismatch. For historical review use the recorded basis of the original work.
 
 - Create or update a project or feature recipe from authorized sources: create-recipe.
 - Build a project, integrate a feature into an existing product, or evolve a capability: follow-recipe.

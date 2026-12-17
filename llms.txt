@@ -2,7 +2,7 @@
 
 > Preserve earned knowledge, avoid unnecessary rediscovery, realize intent independently, verify and improve.
 
-Use an authorized checkout at one consistent revision, or the links below. No installation is required.
+No installation is required. Use one authorized checkout or resolve main once and replace main in the methodology links below with that commit. Use the skill and documents from that revision even if an installed copy differs. If a commit is unavailable, retain the fetched set, date and content hashes and verify that the versions agree before proceeding. Stop on an unresolved mismatch. For historical review use the recorded basis of the original work.
 
 - Create or update a project or feature recipe from authorized sources: create-recipe.
 - Build a project, integrate a feature into an existing product, or evolve a capability: follow-recipe.
@@ -23,6 +23,6 @@ Read the [specification](https://github.com/aiaworks/open-recipe/blob/main/SPECI
 - [Research](https://github.com/aiaworks/open-recipe/blob/main/research/README.md) (optional; not routine workflow instructions)
 - [License](https://github.com/aiaworks/open-recipe/blob/main/LICENSE)
 
-For authorized persistent installation, optional [Skills CLI](https://github.com/vercel-labs/skills): `npx skills add aiaworks/open-recipe --skill create-recipe --skill follow-recipe`. Private repository access is required until public release. Installation has not been tested end to end.
+For authorized persistent installation, optional [Skills CLI](https://github.com/vercel-labs/skills): `npx skills add aiaworks/open-recipe --skill create-recipe --skill follow-recipe`. Retain the exact installed commit with the skills. Verify both skill files against that commit and use the specification and starter from the same tree. Installation has not been tested end to end.
 
 Open Recipe by AIA and contributors. First-party documentation and skills in this repository are Apache-2.0; see LICENSE and NOTICE. Separate recipe packages and third-party material retain their own terms.

@@ -50,6 +50,8 @@ Research, experimentation and debugging earn knowledge. A recipe preserves that 
 
 The recipe defines what to prove; the implementation provides repeatable means to prove it. Reject meaningful departures from intent and accept equally valid alternatives. Use actual outcomes and appropriate technical or experiential evidence, not implementation similarity. For a feature transfer, verify its benefit within the destination's ordinary workflows and preserve existing behavior outside the intended change.
 
+Before building, record the scope and revisions and inspect every supplied reference in full. Log what each one taught you and which decision it informs. Report process and outcomes separately. Both must pass to claim completion.
+
 Build, verify, fix and repeat. Verify intended quality as well as technical correctness. Unresolved mandatory failures or unverified outcomes prevent completion. Report blockers and evidence honestly. Exact historical compatibility matters only when intended.
 
 ## Continuous improvement
@@ -76,7 +78,7 @@ Share transferable discoveries, ambiguities, evidence and improvements. See [con
 
 ## Status and license
 
-Version 0.1 (draft). This is the clean baseline; prior private draft studies remain historical evidence only within their measured scope. The baseline's feature-transfer refinements and economic hypothesis await further evaluation. Software is the tested domain so far; optional skill installation remains untested. See the [changelog](CHANGELOG.md).
+Version 0.2 (draft). Earlier studies remain historical evidence only within their measured scope. Feature transfer and economic benefits need further evaluation. Software is the tested domain so far; optional skill installation remains untested. See the [changelog](CHANGELOG.md).
 
 First-party documentation, recipes, templates and skills in this repository are licensed under the [Apache License, Version 2.0](LICENSE). See [NOTICE](NOTICE) for attribution and scope. Branding assets and third-party material retain their separate rights. This license does not cover original application implementations (including Airspace) or separately published recipe packages. Copies already shared under [CC BY 4.0](https://github.com/aiaworks/open-recipe/blob/1af9c4ad5278c96c19252805065c2bcee7b61387/LICENSE) remain available under those terms.
 

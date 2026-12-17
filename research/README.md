@@ -11,6 +11,14 @@ These historical summaries concern private drafts preceding the clean 0.1 baseli
 - [Study 003](003-common-ground.md): all twelve final products passed their observed intent profiles; no added final-intent benefit from the longer recipe or workflow. An unchanged evolved arm was replication.
 - [Study 005](005-carrycache.md): prior experimental evidence improved starting choices and modestly improved matched-workload outcomes. Incremental written synthesis benefit was small and unstable on miss rate, with favorable replay CPU diagnostics and adverse adaptation cases. Resource savings and return on preparation are unproven.
 
+## Proposed comparison of reference scope
+
+Can a maintainer prepare a smaller feature recipe without losing a consequential obligation? This is an experiment. Full inspection of every reference in the supplied recipe remains mandatory.
+
+Freeze one integration task and one whole-product task. For each, compare the full packet with a separately versioned packet selected by the author in advance from the same sources. Record exclusions and shared rules. Include an easily missed dependency and an incidental illustration in the source pool. If a dependency emerges, pause for an amended packet, inspect the additions and charge the extra work to that run. Keep a missing illustrative asset as a separate stress case.
+
+Use fresh independent builders and equal tools, budgets and hidden outcome checks. Have two reviewers independently score the same evidence, including correct output with missing inspection evidence, before comparing judgments. Separate justified stops under the assigned rules from avoidable blockers caused by packet design. Track missed obligations, review time and total cost per verified result including preparation, repairs and failures. Report zero successes explicitly. Reject any narrower packet that loses consequential evidence. Neither trial changes the published inspection rule.
+
 ## Next experiment: knowledge reuse economics
 
 **Question:** Can an agent achieve an equally good verified result with fewer resources, or a better result with the same resources, by reusing earned knowledge?

@@ -1,7 +1,7 @@
 ---
 name: follow-recipe
 description: Realize a project's or feature's intent independently, apply its knowledge, verify results and preserve useful discoveries.
-license: CC-BY-4.0
+license: Apache-2.0
 ---
 # Follow a recipe
 
@@ -29,4 +29,4 @@ Read the [specification](../../SPECIFICATION.md) and the complete RECIPE.md. If 
 Completion requires a passing reference check and demonstrated intent and mandatory constraints. Fix resolvable failures, rerun regressions and keep verification repeatable. Report revisions, evidence, scope and actual gaps; mandatory failed, partial, blocked or untested outcomes block completion. Do not confuse execution failure with recipe failure or simulations with real outcomes. In read-only verification, report missing evidence and any output findings without modifying the implementation or its verifier. Do not publish, deploy or change intent or permissions without authorization.
 
 ## Attribution
-Open Recipe by AIA and contributors. CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. Source: https://github.com/aiaworks/open-recipe. Preserve attribution and indicate adaptations.
+Open Recipe by AIA and contributors. Apache-2.0. Source, license and notice: https://github.com/aiaworks/open-recipe. Preserve notices and mark modified files when redistributing.

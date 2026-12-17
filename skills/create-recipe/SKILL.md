@@ -1,7 +1,7 @@
 ---
 name: create-recipe
 description: Capture a project or feature's intent, consequential knowledge and meaningful verification in a concise Open Recipe from authorized sources.
-license: CC-BY-4.0
+license: Apache-2.0
 ---
 # Create a recipe
 
@@ -20,4 +20,4 @@ Read the [specification](../../SPECIFICATION.md) and use the [starter](../../rec
 Deliver a coherent, reviewed RECIPE.md and only necessary supporting materials, with the provenance and licensing required by the specification. Mandatory outcomes have actionable verification criteria. Disclose assumptions and unresolved blockers; distinguish recipe readiness from successful implementation. No original software implementation code, unauthorized publication or silent changes to intent. Record concise review evidence; no separate report is required.
 
 ## Attribution
-Open Recipe by AIA and contributors. CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. Source: https://github.com/aiaworks/open-recipe. Preserve attribution and indicate adaptations.
+Open Recipe by AIA and contributors. Apache-2.0. Source, license and notice: https://github.com/aiaworks/open-recipe. Preserve notices and mark modified files when redistributing.

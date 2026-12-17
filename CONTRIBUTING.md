@@ -6,4 +6,4 @@ Report actual results and evidence, initial/final revisions where relevant, scop
 
 Edit canonical documents and preserve historical evidence. For a methodology change, review [AGENTS.md](AGENTS.md) and the optional [research protocol](research/README.md). Version changes to intent or criteria with authorization and rerun affected checks. Keep raw experiments, generated products and sealed evaluations in a separate authorized workspace.
 
-Do not include original or generated implementation code, secrets, private information or unauthorized material. Preserve applicable rights, notices and attribution. First-party documentation and skills are [CC BY 4.0](LICENSE).
+Do not include original or generated implementation code, secrets, private information or unauthorized material. Preserve applicable rights, notices and attribution. First-party documentation and skills are [Apache 2.0](LICENSE).

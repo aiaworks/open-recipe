@@ -14,4 +14,4 @@ Edit canonical documents once. Review affected criteria, cross-document consiste
 
 Keep historical recipes, reports and frozen evidence unchanged. Use the optional [research protocol](research/README.md) to evaluate actual knowledge value, not merely exact compatibility or test counts. Pin revisions, preserve comparable baselines and fresh evaluation cases, distinguish document checks from demonstrated improvement.
 
-First-party documentation and skills: [CC BY 4.0](LICENSE).
+First-party documentation and skills: [Apache 2.0](LICENSE).

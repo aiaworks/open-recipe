@@ -1,5 +1,9 @@
 # Changelog
 
+## License update (2026-12-17)
+
+- First-party documentation, recipes, templates and skills in this repository are now offered under [Apache 2.0](LICENSE). Prior CC BY 4.0 grants remain in effect for copies already released under those terms. No change to the specification version or requirements.
+
 ## 0.1 (draft)
 
 Initial clean baseline. Consolidates the privately developed methodology into a fresh repository and version sequence.

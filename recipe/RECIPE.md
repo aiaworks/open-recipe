@@ -3,7 +3,7 @@
 Recipe version: 0.1.2-draft (standard 0.2)
 Maintainers: AIA (aiaworks)
 Provenance: [canonical README](../README.md), [specification](../SPECIFICATION.md), prior design decisions (website heading pending maintainer confirmation) and [historical pilot](../PILOT.md).
-License: [CC BY 4.0](../LICENSE) for first-party recipe prose; respect asset rights.
+License: [Apache 2.0](../LICENSE) for first-party recipe prose; respect asset rights.
 
 ## Intent
 

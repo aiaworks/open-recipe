@@ -10,7 +10,7 @@ Open Recipe shares the knowledge behind a project or feature so agents can build
 
 Software is the initial focus: share knowledge without distributing the original implementation code. The receiving agent chooses a solution suited to its destination, whether starting from scratch or integrating with an existing codebase. Recipes can also describe designs, processes and other activities.
 
-[Agent guide](llms.txt) · [Specification](SPECIFICATION.md) · [Starter recipe](recipe/STARTER.md) · [Research](research/README.md) · [CC BY 4.0](LICENSE)
+[Agent guide](llms.txt) · [Specification](SPECIFICATION.md) · [Starter recipe](recipe/STARTER.md) · [Research](research/README.md) · [Apache 2.0](LICENSE)
 
 ## Two skills
 
@@ -80,6 +80,6 @@ Share transferable discoveries, ambiguities, evidence and improvements. See [con
 
 Version 0.2 (draft). Earlier studies remain historical evidence only within their measured scope. Feature transfer and economic benefits need further evaluation. Software is the tested domain so far; optional skill installation remains untested. See the [changelog](CHANGELOG.md).
 
-First-party documentation, recipes, templates and skills are [CC BY 4.0](LICENSE). Use and adapt them, including commercially, with attribution to Open Recipe by AIA and contributors, source and license links, and indication of changes. Respect separate third-party, asset and software rights; no rights to original implementation code, trademarks or patents are granted here.
+First-party documentation, recipes, templates and skills in this repository are licensed under the [Apache License, Version 2.0](LICENSE). See [NOTICE](NOTICE) for attribution and scope. Branding assets and third-party material retain their separate rights. This license does not cover original application implementations (including Airspace) or separately published recipe packages. Copies already shared under [CC BY 4.0](https://github.com/aiaworks/open-recipe/blob/1af9c4ad5278c96c19252805065c2bcee7b61387/LICENSE) remain available under those terms.
 
 An AIA initiative.

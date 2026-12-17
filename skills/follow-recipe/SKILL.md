@@ -1,7 +1,7 @@
 ---
 name: follow-recipe
 description: Realize a project's or feature's intent independently, apply its knowledge, verify results and preserve useful discoveries.
-license: CC-BY-4.0
+license: Apache-2.0
 ---
 # Follow a recipe
 
@@ -33,4 +33,4 @@ Report process and outcomes separately as passed, failed or unverified. Building
 For existing work, use the original rules and label any current comparison separately. If no process check applied, mark it not applicable. Unknown rules leave process unverified and completion blocked. Without a known recipe revision and scope, outcomes are also unverified and completion blocked. In read-only mode leave the implementation and verifier untouched. Do not publish, deploy or change intent or permissions without authorization.
 
 ## Attribution
-Open Recipe by AIA and contributors. CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. Source: https://github.com/aiaworks/open-recipe. Preserve attribution and indicate adaptations.
+Open Recipe by AIA and contributors. Apache-2.0. Source, license and notice: https://github.com/aiaworks/open-recipe. Preserve notices and mark modified files when redistributing.
